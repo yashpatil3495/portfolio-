@@ -13,8 +13,8 @@ export const profile = {
   seriesTag: 'THE SERIES',
   /** Fictional studio card shown at the very start of the opening sequence. */
   originalLabel: 'A PATIL ORIGINAL',
-  role: 'Full-Stack & AI Developer',
-  tagline: ['Full-Stack Developer', 'AI / LLMs', 'Hackathon Builder'],
+  role: 'Full-Stack Developer & Startup Founder',
+  tagline: ['Full-Stack Developer', 'AI / LLMs', 'Startup Founder'],
   intro:
     'I study Computer Engineering at JSPM RSCOE alongside a BS in Data Science and Management at IIT Madras. I build web products with React, Next.js, Node.js, and LLMs, mostly tested under 24-hour hackathon deadlines.',
   location: 'Pune, Maharashtra',
@@ -71,6 +71,17 @@ export const education: Education[] = [
 ];
 
 export const experience = [
+  {
+    company: 'Atmosync',
+    role: 'Founder & Lead Developer',
+    place: 'Pune, India',
+    period: '2026 – Present',
+    points: [
+      'Founded Atmosync, a pre-launch B2B SaaS startup built around the idea that business operations should feel effortless and in sync.',
+      'Architecting the product from the ground up — from system design and tech stack selection to frontend and backend development.',
+      'Leading all technical decisions as the sole developer while managing product vision and go-to-market strategy.',
+    ],
+  },
   {
     company: 'Mathematics Club, JSPM RSCOE',
     role: 'Tech Lead',
@@ -518,6 +529,16 @@ export const seasons: Season[] = [
         palette: ocean,
         sectionId: 'about',
       },
+      {
+        code: 'S04 E06',
+        title: 'Atmosync',
+        description:
+          'Founded Atmosync — a pre-launch B2B SaaS startup. Stepped into the role of Founder & Lead Developer, owning the full product from system design to frontend, backend, and vision.',
+        tags: ['Startup', 'Founder', 'SaaS', 'B2B', 'Pre-Launch'],
+        runtime: '2026 – Present',
+        palette: { from: '#040c1e', via: '#0d2d6e', to: '#030710', accent: '#4a9eff' },
+        sectionId: 'story',
+      },
     ],
   },
 ];
@@ -525,6 +546,13 @@ export const seasons: Season[] = [
 export type TopPick = { label: string; title: string; detail: string; palette: Palette; projectId?: string; sectionId?: SectionId };
 
 export const topPicks: TopPick[] = [
+  {
+    label: 'Startup Founder',
+    title: 'Atmosync',
+    detail: 'Business, in sync. — Pre-launch B2B SaaS',
+    palette: { from: '#040c1e', via: '#0d2d6e', to: '#030710', accent: '#4a9eff' },
+    sectionId: 'story',
+  },
   { label: 'AI Build', title: 'EmoLearn', detail: 'Claude AI, Emotion AI, SSE', palette: crimson, projectId: 'emolearn' },
   { label: 'State Podium', title: 'Genesis Hackathon', detail: '2nd Place, JSPM RSCOE', palette: amber, sectionId: 'moments' },
   { label: 'Multilingual AI', title: 'ScholarHub', detail: 'Matching engine, EN / HI / MR', palette: ocean, projectId: 'scholarhub' },
@@ -552,6 +580,11 @@ export const introSlides: IntroSlide[] = [
     title: 'Full-stack and AI',
     lines: ['JavaScript, Python, C, C++, React, Next.js 15, Node.js', 'Supabase, Firebase, Claude AI, GPT APIs, SSE streaming'],
     chips: ['React', 'Next.js', 'Node.js', 'Claude AI', 'Supabase', 'Tailwind'],
+  },
+  {
+    kicker: 'Startup',
+    title: 'Founder @ Atmosync',
+    lines: ['Founded Atmosync — B2B SaaS, pre-launch.', 'Business, in sync.'],
   },
   {
     kicker: 'Leadership',
