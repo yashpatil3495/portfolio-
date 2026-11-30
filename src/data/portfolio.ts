@@ -23,7 +23,7 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/yash-patil',
     github: 'https://github.com/yashpatil3495',
   },
-  resumePdf: '/assets/Yash_Patil_Resume.pdf',
+  resumePdf: '/assets/Yash_Patil_Resume.pdf?v=2026-12',
   portrait: {
     src: '/assets/portrait-720.webp',
     srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
